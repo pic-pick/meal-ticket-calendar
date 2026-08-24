@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">식권 캘린더</string>
+    <string name="widget_description">오늘 식권 사용량과 남은 식권을 빠르게 확인하고 수정합니다.</string>
+</resources>

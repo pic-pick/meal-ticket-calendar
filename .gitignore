@@ -1,0 +1,16 @@
+.DS_Store
+.gradle
+/.idea
+/build
+/app/build
+/app/.cxx
+/local.properties
+*.iml
+/.cxx
+/.externalNativeBuild
+/captures
+/keystore.properties
+*.jks
+*.keystore
+/device-screenshot*.png
+/emulator-*.png
